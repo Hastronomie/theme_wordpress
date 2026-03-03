@@ -1,0 +1,729 @@
+[06-Feb-2026 12:51:25 UTC] PHP Warning:  require_once(classes/OptionsFooterPage.php): Failed to open stream: No such file or directory in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php on line 180
+[06-Feb-2026 12:51:25 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'classes/OptionsFooterPage.php' (include_path='.:/usr/share/php:/www/wp-content/pear') in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php:180
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-settings.php(710): include()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-config.php(103): require_once('C:\\Users\\marco\\...')
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-load.php(50): require_once('C:\\Users\\marco\\...')
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-admin\admin.php(35): require_once('C:\\Users\\marco\\...')
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-admin\themes.php(10): require_once('C:\\Users\\marco\\...')
+#5 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php on line 180
+[06-Feb-2026 12:51:25 UTC] PHP Warning:  Trying to access array offset on value of type bool in C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-recovery-mode-email-service.php on line 367
+[06-Feb-2026 12:51:25 UTC] PHP Warning:  Trying to access array offset on value of type bool in C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-recovery-mode-email-service.php on line 368
+[06-Feb-2026 12:51:59 UTC] PHP Warning:  require_once(classes/OptionsFooterPage.php): Failed to open stream: No such file or directory in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php on line 180
+[06-Feb-2026 12:51:59 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'classes/OptionsFooterPage.php' (include_path='.:/usr/share/php:/www/wp-content/pear') in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php:180
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-settings.php(710): include()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-config.php(103): require_once('C:\\Users\\marco\\...')
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-load.php(50): require_once('C:\\Users\\marco\\...')
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-admin\admin.php(35): require_once('C:\\Users\\marco\\...')
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-admin\themes.php(10): require_once('C:\\Users\\marco\\...')
+#5 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php on line 180
+[06-Feb-2026 12:51:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MonTheme\add_meta_box() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php:117
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-settings.php(710): include()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-config.php(103): require_once('C:\\Users\\marco\\...')
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-load.php(50): require_once('C:\\Users\\marco\\...')
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(13): require_once('C:\\Users\\marco\\...')
+#4 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#5 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php on line 117
+[06-Feb-2026 12:52:31 UTC] PHP Warning:  require_once(optionsFooterPage.php): Failed to open stream: No such file or directory in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php on line 180
+[06-Feb-2026 12:52:31 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'optionsFooterPage.php' (include_path='.:/usr/share/php:/www/wp-content/pear') in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php:180
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-settings.php(710): include()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-config.php(103): require_once('C:\\Users\\marco\\...')
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-load.php(50): require_once('C:\\Users\\marco\\...')
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-admin\admin.php(35): require_once('C:\\Users\\marco\\...')
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-admin\themes.php(10): require_once('C:\\Users\\marco\\...')
+#5 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php on line 180
+[06-Feb-2026 12:52:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MonTheme\add_meta_box() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php:117
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-settings.php(710): include()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-config.php(103): require_once('C:\\Users\\marco\\...')
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-load.php(50): require_once('C:\\Users\\marco\\...')
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(13): require_once('C:\\Users\\marco\\...')
+#4 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#5 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php on line 117
+[06-Feb-2026 12:52:43 UTC] PHP Fatal error:  Uncaught TypeError: call_user_func_array(): Argument #1 ($callback) must be a valid callback, class MonTheme\OptionsFooterPage does not have a method "add_menu" in C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php:341
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-admin\includes\menu.php(161): do_action('admin_menu', '')
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-admin\menu.php(437): require_once('C:\\Users\\marco\\...')
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-admin\admin.php(163): require('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-admin\themes.php(10): require_once('C:\\Users\\marco\\...')
+#6 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php on line 341
+[06-Feb-2026 12:52:44 UTC] PHP Fatal error:  Uncaught TypeError: call_user_func_array(): Argument #1 ($callback) must be a valid callback, class MonTheme\OptionsFooterPage does not have a method "add_menu" in C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php:341
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-admin\includes\menu.php(161): do_action('admin_menu', '')
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-admin\menu.php(437): require_once('C:\\Users\\marco\\...')
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-admin\admin.php(163): require('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-admin\themes.php(10): require_once('C:\\Users\\marco\\...')
+#6 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php on line 341
+[06-Feb-2026 12:52:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MonTheme\add_meta_box() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php:117
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-settings.php(710): include()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-config.php(103): require_once('C:\\Users\\marco\\...')
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-load.php(50): require_once('C:\\Users\\marco\\...')
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-cron.php(46): require_once('C:\\Users\\marco\\...')
+#4 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php on line 117
+[06-Feb-2026 12:52:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MonTheme\add_meta_box() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php:117
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-settings.php(710): include()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-config.php(103): require_once('C:\\Users\\marco\\...')
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-load.php(50): require_once('C:\\Users\\marco\\...')
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(13): require_once('C:\\Users\\marco\\...')
+#4 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#5 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php on line 117
+[06-Feb-2026 12:54:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MonTheme\add_meta_box() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php:117
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-settings.php(710): include()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-config.php(103): require_once('C:\\Users\\marco\\...')
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-load.php(50): require_once('C:\\Users\\marco\\...')
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-cron.php(46): require_once('C:\\Users\\marco\\...')
+#4 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php on line 117
+[06-Feb-2026 12:54:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MonTheme\add_meta_box() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php:117
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-settings.php(710): include()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-config.php(103): require_once('C:\\Users\\marco\\...')
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-load.php(50): require_once('C:\\Users\\marco\\...')
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(13): require_once('C:\\Users\\marco\\...')
+#4 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#5 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php on line 117
+[06-Feb-2026 12:54:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MonTheme\add_meta_box() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php:117
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-settings.php(710): include()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-config.php(103): require_once('C:\\Users\\marco\\...')
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-load.php(50): require_once('C:\\Users\\marco\\...')
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-admin\admin-ajax.php(22): require_once('C:\\Users\\marco\\...')
+#4 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php on line 117
+[06-Feb-2026 12:54:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MonTheme\add_meta_box() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php:117
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-settings.php(710): include()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-config.php(103): require_once('C:\\Users\\marco\\...')
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-load.php(50): require_once('C:\\Users\\marco\\...')
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(13): require_once('C:\\Users\\marco\\...')
+#4 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#5 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php on line 117
+[06-Feb-2026 12:54:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MonTheme\add_meta_box() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php:117
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-settings.php(710): include()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-config.php(103): require_once('C:\\Users\\marco\\...')
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-load.php(50): require_once('C:\\Users\\marco\\...')
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(13): require_once('C:\\Users\\marco\\...')
+#4 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#5 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php on line 117
+[06-Feb-2026 12:54:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MonTheme\add_meta_box() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php:117
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-settings.php(710): include()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-config.php(103): require_once('C:\\Users\\marco\\...')
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-load.php(50): require_once('C:\\Users\\marco\\...')
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(13): require_once('C:\\Users\\marco\\...')
+#4 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#5 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php on line 117
+[06-Feb-2026 12:55:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MonTheme\add_meta_box() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php:112
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-settings.php(710): include()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-config.php(103): require_once('C:\\Users\\marco\\...')
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-load.php(50): require_once('C:\\Users\\marco\\...')
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(13): require_once('C:\\Users\\marco\\...')
+#4 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#5 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php on line 112
+[06-Feb-2026 12:55:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MonTheme\add_meta_box() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php:112
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-settings.php(710): include()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-config.php(103): require_once('C:\\Users\\marco\\...')
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-load.php(50): require_once('C:\\Users\\marco\\...')
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(13): require_once('C:\\Users\\marco\\...')
+#4 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#5 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php on line 112
+[06-Feb-2026 13:02:03 UTC] PHP Fatal error:  Uncaught TypeError: call_user_func_array(): Argument #1 ($callback) must be a valid callback, function "MonTheme\title" not found or invalid function name in C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php:343
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\plugin.php(205): WP_Hook->apply_filters('Mon porfolio - ...', Array)
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\plugins\wordpress-seo\src\presenters\title-presenter.php(75): apply_filters('wpseo_title', 'Mon porfolio - ...', Object(Yoast\WP\SEO\Presentations\Indexable_Home_Page_Presentation))
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php(341): Yoast\WP\SEO\Presenters\Title_Presenter->get_title('')
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\plugin.php(205): WP_Hook->apply_filters('', Array)
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(1188): apply_filters('pre_get_documen...', '')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\plugins\wordpress-seo\src\presenters\title-presenter.php(41): wp_get_document_title()
+#6 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\plugins\wordpress-seo\src\integrations\front-end-integration.php(268): Yoast\WP\SEO\Presenters\Title_Presenter->get()
+#7 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php(341): Yoast\WP\SEO\Integrations\Front_End_Integration->filter_title('')
+#8 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\plugin.php(205): WP_Hook->apply_filters('', Array)
+#9 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(1188): apply_filters('pre_get_documen...', '')
+#10 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\plugins\wordpress-seo\src\presenters\title-presenter.php(41): wp_get_document_title()
+#11 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\plugins\wordpress-seo\src\presenters\title-presenter.php(52): Yoast\WP\SEO\Presenters\Title_Presenter->get()
+#12 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\plugins\wordpress-seo\src\integrations\front-end-integration.php(419): Yoast\WP\SEO\Presenters\Title_Presenter->present()
+#13 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php(341): Yoast\WP\SEO\Integrations\Front_End_Integration->present_head('')
+#14 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#15 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#16 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\plugins\wordpress-seo\src\integrations\front-end-integration.php(390): do_action('wpseo_head')
+#17 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php(341): Yoast\WP\SEO\Integrations\Front_End_Integration->call_wpseo_head('')
+#18 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#19 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#20 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(3197): do_action('wp_head')
+#21 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php(7): wp_head()
+#22 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once('C:\\Users\\marco\\...')
+#23 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#24 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#25 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\front-page.php(2): get_header()
+#26 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#27 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#28 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#29 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php on line 343
+[06-Feb-2026 13:03:01 UTC] PHP Fatal error:  Uncaught TypeError: call_user_func_array(): Argument #1 ($callback) must be a valid callback, function "MonTheme\title" not found or invalid function name in C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php:343
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\plugin.php(205): WP_Hook->apply_filters('Mon porfolio - ...', Array)
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\plugins\wordpress-seo\src\presenters\title-presenter.php(75): apply_filters('wpseo_title', 'Mon porfolio - ...', Object(Yoast\WP\SEO\Presentations\Indexable_Home_Page_Presentation))
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php(341): Yoast\WP\SEO\Presenters\Title_Presenter->get_title('')
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\plugin.php(205): WP_Hook->apply_filters('', Array)
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(1188): apply_filters('pre_get_documen...', '')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\plugins\wordpress-seo\src\presenters\title-presenter.php(41): wp_get_document_title()
+#6 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\plugins\wordpress-seo\src\integrations\front-end-integration.php(268): Yoast\WP\SEO\Presenters\Title_Presenter->get()
+#7 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php(341): Yoast\WP\SEO\Integrations\Front_End_Integration->filter_title('')
+#8 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\plugin.php(205): WP_Hook->apply_filters('', Array)
+#9 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(1188): apply_filters('pre_get_documen...', '')
+#10 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\plugins\wordpress-seo\src\presenters\title-presenter.php(41): wp_get_document_title()
+#11 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\plugins\wordpress-seo\src\presenters\title-presenter.php(52): Yoast\WP\SEO\Presenters\Title_Presenter->get()
+#12 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\plugins\wordpress-seo\src\integrations\front-end-integration.php(419): Yoast\WP\SEO\Presenters\Title_Presenter->present()
+#13 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php(341): Yoast\WP\SEO\Integrations\Front_End_Integration->present_head('')
+#14 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#15 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#16 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\plugins\wordpress-seo\src\integrations\front-end-integration.php(390): do_action('wpseo_head')
+#17 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php(341): Yoast\WP\SEO\Integrations\Front_End_Integration->call_wpseo_head('')
+#18 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#19 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#20 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(3197): do_action('wp_head')
+#21 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php(7): wp_head()
+#22 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once('C:\\Users\\marco\\...')
+#23 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#24 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#25 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\front-page.php(2): get_header()
+#26 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#27 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#28 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#29 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php on line 343
+[06-Feb-2026 13:07:28 UTC] PHP Fatal error:  Uncaught TypeError: call_user_func_array(): Argument #1 ($callback) must be a valid callback, function "MonTheme\title" not found or invalid function name in C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php:343
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\plugin.php(205): WP_Hook->apply_filters('Mon porfolio - ...', Array)
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\plugins\wordpress-seo\src\presenters\title-presenter.php(75): apply_filters('wpseo_title', 'Mon porfolio - ...', Object(Yoast\WP\SEO\Presentations\Indexable_Home_Page_Presentation))
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php(341): Yoast\WP\SEO\Presenters\Title_Presenter->get_title('')
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\plugin.php(205): WP_Hook->apply_filters('', Array)
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(1188): apply_filters('pre_get_documen...', '')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\plugins\wordpress-seo\src\presenters\title-presenter.php(41): wp_get_document_title()
+#6 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\plugins\wordpress-seo\src\integrations\front-end-integration.php(268): Yoast\WP\SEO\Presenters\Title_Presenter->get()
+#7 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php(341): Yoast\WP\SEO\Integrations\Front_End_Integration->filter_title('')
+#8 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\plugin.php(205): WP_Hook->apply_filters('', Array)
+#9 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(1188): apply_filters('pre_get_documen...', '')
+#10 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\plugins\wordpress-seo\src\presenters\title-presenter.php(41): wp_get_document_title()
+#11 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\plugins\wordpress-seo\src\presenters\title-presenter.php(52): Yoast\WP\SEO\Presenters\Title_Presenter->get()
+#12 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\plugins\wordpress-seo\src\integrations\front-end-integration.php(419): Yoast\WP\SEO\Presenters\Title_Presenter->present()
+#13 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php(341): Yoast\WP\SEO\Integrations\Front_End_Integration->present_head('')
+#14 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#15 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#16 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\plugins\wordpress-seo\src\integrations\front-end-integration.php(390): do_action('wpseo_head')
+#17 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php(341): Yoast\WP\SEO\Integrations\Front_End_Integration->call_wpseo_head('')
+#18 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#19 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#20 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(3197): do_action('wp_head')
+#21 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php(7): wp_head()
+#22 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once('C:\\Users\\marco\\...')
+#23 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#24 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#25 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\front-page.php(2): get_header()
+#26 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#27 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#28 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#29 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php on line 343
+[06-Feb-2026 13:36:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\index.php(3): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 13:36:32 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\front-page.php on line 29
+[06-Feb-2026 13:36:32 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\front-page.php on line 29
+[06-Feb-2026 13:37:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\index.php(3): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 13:50:56 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\front-page.php on line 41
+[06-Feb-2026 13:50:56 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\front-page.php on line 41
+[06-Feb-2026 13:51:25 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\front-page.php on line 41
+[06-Feb-2026 13:51:25 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\front-page.php on line 41
+[06-Feb-2026 13:51:58 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\front-page.php on line 41
+[06-Feb-2026 13:51:58 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\front-page.php on line 41
+[06-Feb-2026 13:52:45 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\front-page.php on line 41
+[06-Feb-2026 13:52:45 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\front-page.php on line 41
+[06-Feb-2026 13:53:15 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\front-page.php on line 41
+[06-Feb-2026 13:53:15 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\front-page.php on line 41
+[06-Feb-2026 13:58:02 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\front-page.php on line 41
+[06-Feb-2026 13:58:02 UTC] PHP Warning:  Attempt to read property "name" on array in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\front-page.php on line 41
+[06-Feb-2026 14:01:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\index.php(3): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:07:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\index.php(3): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:10:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\index.php(3): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:16:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\index.php(3): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:16:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\index.php(3): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:16:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\index.php(3): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:19:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\index.php(3): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:19:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\index.php(3): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:19:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\index.php(3): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:19:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\index.php(3): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:20:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\index.php(3): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:22:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\archive-projets.php(1): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:22:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\archive-projets.php(1): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:22:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\archive-projets.php(1): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:22:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\archive-projets.php(1): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:23:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\archive-projets.php(1): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:23:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\archive-projets.php(1): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:23:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\archive-projets.php(1): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:23:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\archive-projets.php(1): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:24:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\archive-projets.php(1): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:24:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\archive-projets.php(1): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:25:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\archive-projets.php(1): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:25:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\archive-projets.php(1): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:26:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\archive-projets.php(1): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:27:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\archive-projets.php(1): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:28:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\archive-projets.php(1): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:32:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\archive-projets.php(1): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:32:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\archive-projets.php(1): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:35:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\archive-projets.php(1): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:36:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\archive-projets.php(1): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:37:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\archive-projets.php(1): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:37:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\archive-projets.php(1): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:39:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:16
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\archive-projets.php(1): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 16
+[06-Feb-2026 14:40:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_type_archive_link() in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php:17
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\archive-projets.php(1): get_header()
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#6 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#7 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php on line 17
+[10-Feb-2026 12:56:48 UTC] PHP Fatal error:  Uncaught TypeError: call_user_func_array(): Argument #1 ($callback) must be a valid callback, class MonTheme\OptionsFooterPage does not have a method "render" in C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php:341
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-admin\admin.php(264): do_action('settings_page_p...')
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-admin\options-general.php(10): require_once('C:\\Users\\marco\\...')
+#4 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php on line 341
+[10-Feb-2026 12:57:17 UTC] PHP Fatal error:  Uncaught TypeError: call_user_func_array(): Argument #1 ($callback) must be a valid callback, class MonTheme\OptionsFooterPage does not have a method "render" in C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php:341
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-admin\admin.php(264): do_action('settings_page_p...')
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-admin\options-general.php(10): require_once('C:\\Users\\marco\\...')
+#4 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php on line 341
+[12-Feb-2026 09:54:18 UTC] PHP Parse error:  syntax error, unexpected identifier "WP_Customize_Manager" in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\functions.php on line 34
+[12-Feb-2026 09:54:18 UTC] PHP Warning:  Trying to access array offset on value of type bool in C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-recovery-mode-email-service.php on line 367
+[12-Feb-2026 09:54:18 UTC] PHP Warning:  Trying to access array offset on value of type bool in C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-recovery-mode-email-service.php on line 368
+[12-Feb-2026 10:01:21 UTC] Erreur d’événement de replanification de tâche pour le crochet elementor_1_elementor_updater_cron. Code d’erreur : invalid_schedule. Message d’erreur : L’évènement planifié n’existe pas.. Données : {"schedule":"elementor_1_elementor_updater_cron_interval","args":[],"interval":300}
+[12-Feb-2026 10:05:21 UTC] PHP Parse error:  syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\front-page.php on line 58
+[12-Feb-2026 10:08:16 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\front-page.php on line 10
+[12-Feb-2026 12:54:39 UTC] PHP Fatal error:  Uncaught TypeError: call_user_func_array(): Argument #1 ($callback) must be a valid callback, function "montheme_register_assets" not found or invalid function name in C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php:341
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\script-loader.php(2311): do_action('wp_enqueue_scri...')
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php(341): wp_enqueue_scripts('')
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#6 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(3197): do_action('wp_head')
+#7 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php(7): wp_head()
+#8 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once('C:\\Users\\marco\\...')
+#9 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#10 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#11 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\front-page.php(2): get_header()
+#12 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#13 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#14 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#15 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php on line 341
+[12-Feb-2026 12:55:40 UTC] PHP Fatal error:  Uncaught TypeError: call_user_func_array(): Argument #1 ($callback) must be a valid callback, function "register_assets" not found or invalid function name in C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php:341
+Stack trace:
+#0 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#1 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#2 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\script-loader.php(2311): do_action('wp_enqueue_scri...')
+#3 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php(341): wp_enqueue_scripts('')
+#4 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#5 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#6 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(3197): do_action('wp_head')
+#7 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\header.php(7): wp_head()
+#8 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(814): require_once('C:\\Users\\marco\\...')
+#9 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template.php(749): load_template('C:\\Users\\marco\\...', true, Array)
+#10 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#11 C:\Users\marco\Local Sites\porfolio\app\public\wp-content\themes\monTheme\front-page.php(2): get_header()
+#12 C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\template-loader.php(125): include('C:\\Users\\marco\\...')
+#13 C:\Users\marco\Local Sites\porfolio\app\public\wp-blog-header.php(19): require_once('C:\\Users\\marco\\...')
+#14 C:\Users\marco\Local Sites\porfolio\app\public\index.php(17): require('C:\\Users\\marco\\...')
+#15 {main}
+  thrown in C:\Users\marco\Local Sites\porfolio\app\public\wp-includes\class-wp-hook.php on line 341
+[26-Feb-2026 15:03:51 UTC] Erreur d’événement de replanification de tâche pour le crochet elementor_1_elementor_updater_cron. Code d’erreur : invalid_schedule. Message d’erreur : L’évènement planifié n’existe pas.. Données : {"schedule":"elementor_1_elementor_updater_cron_interval","args":[],"interval":300}
+[03-Mar-2026 12:36:12 UTC] PHP Warning:  Undefined array key "url" in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\plugins\wpforms-lite\src\Forms\IconChoices.php on line 127
+[03-Mar-2026 12:36:12 UTC] PHP Warning:  Undefined array key "path" in C:\Users\marco\Local Sites\porfolio\app\public\wp-content\plugins\wpforms-lite\src\Forms\IconChoices.php on line 128

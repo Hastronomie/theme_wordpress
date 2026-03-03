@@ -1,0 +1,3 @@
+2026/02/24 09:33:32 [error] 224444#225132: *30 WSARecv() failed (10054: Une connexion existante a dû être fermée par l’hôte distant) while reading response header from upstream, client: 127.0.0.1, server: , request: "POST /wp-cron.php?doing_wp_cron=1771922012.3179230690002441406250 HTTP/1.1", upstream: "fastcgi://127.0.0.1:10009", host: "porfolio.local"
+2026/02/28 11:59:17 [alert] 286600#308980: worker process 368396 exited with code C0000142
+2026/02/28 11:59:17 [alert] 286600#308980: could not respawn worker
